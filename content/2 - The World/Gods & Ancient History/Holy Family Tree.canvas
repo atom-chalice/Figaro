@@ -1,0 +1,39 @@
+{
+	"nodes":[
+		{"id":"b343beceae6f7f82","type":"text","text":"![[LUCA]]","x":-199,"y":-826,"width":446,"height":333},
+		{"id":"01b70ab6cca92b57","type":"text","text":"![[Adonis]]","x":-502,"y":-386,"width":303,"height":252},
+		{"id":"3eb0391e34d7fd0e","type":"text","text":"![[Orphee]]","x":-682,"y":-6,"width":303,"height":252},
+		{"id":"279ada3ca09e77ff","type":"text","text":"![[Valravn]]","x":-322,"y":-6,"width":303,"height":252},
+		{"id":"5e8684ef38c62951","type":"text","text":"![[Aniva]]","x":247,"y":-386,"width":303,"height":252},
+		{"id":"a545a96605da70cc","type":"text","text":"![[Giraud]]","x":61,"y":-6,"width":303,"height":252},
+		{"id":"088e55212fb3bd19","type":"text","text":"![[Nepenthe]]","x":426,"y":-6,"width":303,"height":252},
+		{"id":"35b1d212fe0aa2da","type":"text","text":"![[Viscera]]","x":-127,"y":334,"width":303,"height":252},
+		{"id":"02185eddda149ec9","type":"text","text":"![[Belaine]]","x":426,"y":334,"width":303,"height":252},
+		{"id":"62bbd1a247ed3c9a","type":"text","text":"![[Onur]]","x":-682,"y":334,"width":303,"height":252},
+		{"id":"cb31fdf9563c54c3","type":"text","text":"![[Xunyu]]","x":-430,"y":674,"width":303,"height":252},
+		{"id":"85d1682be6d849fa","type":"text","text":"MORTAL","x":781,"y":186,"width":118,"height":60},
+		{"id":"7308f959397c8002","type":"text","text":"# THE GODS","x":-68,"y":-926,"width":185,"height":60,"color":"1"},
+		{"id":"e28f8f7242b0945f","type":"text","text":"MAJOR GODS","x":-899,"y":90,"width":161,"height":50,"color":"4"},
+		{"id":"a7b7785268d7c4be","type":"text","text":"ELDER GODS","x":-899,"y":-285,"width":161,"height":50,"color":"4"},
+		{"id":"c052456880d323f7","type":"text","text":"CREATOR","x":-899,"y":-709,"width":161,"height":50,"color":"4"},
+		{"id":"67f5636ac40d3ea4","type":"text","text":"LESSER GODS","x":-899,"y":400,"width":161,"height":60,"color":"4"},
+		{"id":"a348d6e2f1f4a467","type":"text","text":"SPIRITS","x":-899,"y":770,"width":161,"height":60,"color":"4"},
+		{"id":"42bc0bd3fab71338","type":"text","text":"DEMIGOD","x":781,"y":360,"width":161,"height":60,"color":"4"},
+		{"id":"3cbab9cc0d11a6f5","type":"text","text":"**How the Gods have offspring**\n- **Elder & Major Gods:** LUCA's golden and silver figs became Aniva and Adonis. As the four figs after Adonis and Aniva laid unripe each Elder took two into their body and carried them to term. Aniva bore the green and red figs (Giraud, Nepenthe) and Adonis the pale and blue (Valravn, Orphee).\n- **Lesser Gods:** Every fig holds seeds that renew slowly, so the Gods have few children. Orphee carried one alone to bear Onur, while Valravn and Giraud, and later Onur and Viscera, each gave a seed. A seed-born God has no fig, and takes the shape of what they embody.\n- **Demi-Gods:** Belaine is the child of Nepenthe and a mortal. He had divine blood but no seed and no fig, took his father's shape, and the Tree never recognised him. \n","x":161,"y":674,"width":568,"height":326,"color":"1"}
+	],
+	"edges":[
+		{"id":"d3b7e9e64ed1761a","fromNode":"b343beceae6f7f82","fromSide":"bottom","toNode":"01b70ab6cca92b57","toSide":"top"},
+		{"id":"1f336ccaed80e78b","fromNode":"b343beceae6f7f82","fromSide":"bottom","toNode":"5e8684ef38c62951","toSide":"top"},
+		{"id":"541305299a9ab0e5","fromNode":"01b70ab6cca92b57","fromSide":"bottom","toNode":"3eb0391e34d7fd0e","toSide":"top"},
+		{"id":"682276945e38ed88","fromNode":"01b70ab6cca92b57","fromSide":"bottom","toNode":"279ada3ca09e77ff","toSide":"top"},
+		{"id":"f26d505d470e5278","fromNode":"3eb0391e34d7fd0e","fromSide":"bottom","toNode":"62bbd1a247ed3c9a","toSide":"top"},
+		{"id":"9d07b9916c25e75b","fromNode":"279ada3ca09e77ff","fromSide":"bottom","toNode":"35b1d212fe0aa2da","toSide":"top"},
+		{"id":"da7da963349645b9","fromNode":"5e8684ef38c62951","fromSide":"bottom","toNode":"a545a96605da70cc","toSide":"top"},
+		{"id":"81bbabfbcc8ceb5c","fromNode":"5e8684ef38c62951","fromSide":"bottom","toNode":"088e55212fb3bd19","toSide":"top"},
+		{"id":"2ae39abf5ffd4275","fromNode":"a545a96605da70cc","fromSide":"bottom","toNode":"35b1d212fe0aa2da","toSide":"top"},
+		{"id":"e693663b31d55429","fromNode":"088e55212fb3bd19","fromSide":"bottom","toNode":"02185eddda149ec9","toSide":"top"},
+		{"id":"dc03ea29271551bc","fromNode":"35b1d212fe0aa2da","fromSide":"bottom","toNode":"cb31fdf9563c54c3","toSide":"top"},
+		{"id":"3de0a5603901ddb2","fromNode":"85d1682be6d849fa","fromSide":"bottom","toNode":"02185eddda149ec9","toSide":"top"},
+		{"id":"51c52a2e13919e4f","fromNode":"62bbd1a247ed3c9a","fromSide":"bottom","toNode":"cb31fdf9563c54c3","toSide":"top"}
+	]
+}

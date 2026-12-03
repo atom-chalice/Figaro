@@ -1,0 +1,1 @@
+The period of time between the [[The Holy War]] and before [[The Split]] where [[Adonis]] and [[Aniva]] stop orbiting the planet, leaving one side in eternal day and the other in eternal night.

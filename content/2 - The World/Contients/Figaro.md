@@ -1,0 +1,4 @@
+Before the Split, Figaro was the name of the supercontinent that spanned across the world. This is where life began and the first civilisations prospered. That is until the events of [[The Holy War]].
+When the Leviathan manifested within the southern pole of the planet, the continents of Figaro were split and dragged by sheer force. Now each continent follows their own rotation, grouped into four rows with each row containing four continents. Each row rotates at a different speed, with the rows three and four the closest to the whirlpool moving the fastest. Meaning, the continents within the fourth row have a shorter day and night cycle, and the first has a longer cycle.
+![[content/attachments/Leviathan.png]]
+View of the Leviathan from space.
