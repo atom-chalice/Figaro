@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: atom-chalice.github.io/Figaro
+  baseUrl: atom-chalice.github.io/Figaro/
   ignorePatterns:
     - private
     - templates
