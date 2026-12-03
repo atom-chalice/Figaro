@@ -1,5 +1,5 @@
->R1: Sun worhsipping nomad beastfolk. A vast golden desert country ravagged by intense sand storms. 
-![[content/attachments/Pasted image 20260926172530.png]]
+>R1: Sun worhsipping nomad beastfolk. A vast golden desert country ravagged by intense sand storms. ![[content/attachments/Pasted image 20260926172530.png]]
+
 
 # TOPOGRAPHY & LANDFORMS
 During the Split, Madiyani was almost separated into two islands along its great rift valley. This valley contains the sea of Raba and Shuuk. 
