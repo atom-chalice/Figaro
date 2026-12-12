@@ -1,1 +1,0 @@
-A group of [[Aniva]] devotees established during [[The Holy War]]. 

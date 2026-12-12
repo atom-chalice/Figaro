@@ -1,0 +1,32 @@
+{
+	"nodes":[
+		{"id":"9a576c7024633b00","x":304,"y":320,"width":400,"height":235,"type":"file","file":"content/The World/Gods & Ancient History/The Gods of Figaro/Aniva.md"},
+		{"id":"d9823845d5dadd49","x":-720,"y":720,"width":400,"height":232,"type":"file","file":"content/The World/Gods & Ancient History/The Gods of Figaro/Orphee.md"},
+		{"id":"ce3b2a6cd6233e7f","x":-216,"y":720,"width":400,"height":232,"type":"file","file":"content/The World/Gods & Ancient History/The Gods of Figaro/Valravn.md"},
+		{"id":"b23e8155716be5b1","x":304,"y":720,"width":400,"height":232,"type":"file","file":"content/The World/Gods & Ancient History/The Gods of Figaro/Giraud.md"},
+		{"id":"bd8f20d6ef543d95","x":840,"y":720,"width":400,"height":232,"type":"file","file":"content/The World/Gods & Ancient History/The Gods of Figaro/Nepenthe.md"},
+		{"id":"a2b0a25202902ac6","x":-216,"y":320,"width":400,"height":235,"type":"file","file":"content/The World/Gods & Ancient History/The Gods of Figaro/Adonis.md"},
+		{"id":"3f80f5e9f7e51f0d","x":50,"y":-259,"width":400,"height":400,"type":"file","file":"content/The World/Gods & Ancient History/The Gods of Figaro/LUCA.md"},
+		{"id":"5f9c36aa6a96d22e","x":-720,"y":1080,"width":400,"height":232,"type":"file","file":"content/The World/Gods & Ancient History/The Gods of Figaro/Onur.md"},
+		{"id":"ef1f129754c7ce8a","x":-216,"y":1080,"width":400,"height":232,"type":"file","file":"content/The World/Gods & Ancient History/The Gods of Figaro/Viscera.md"},
+		{"id":"6ec657d2c95e0243","x":-477,"y":1455,"width":400,"height":232,"type":"file","file":"content/The World/Gods & Ancient History/The Gods of Figaro/Xunyu.md"},
+		{"id":"be7e3da620489fcd","x":840,"y":1080,"width":400,"height":232,"type":"file","file":"content/The World/Gods & Ancient History/The Gods of Figaro/Belaine.md"},
+		{"id":"6c5667aaabff44f2","x":1290,"y":888,"width":130,"height":64,"type":"text","text":"Mortal"},
+		{"id":"a407efa26a0e8f0b","x":250,"y":1403,"width":748,"height":284,"type":"text","text":"How the Gods have offspring\n\n- **Elder & Major Gods:** LUCA's golden and silver figs became Aniva and Adonis. As the four figs after Adonis and Aniva laid unripe each Elder took two into their body and carried them to term. Aniva bore the green and red figs (Giraud, Nepenthe) and Adonis the pale and blue (Valravn, Orphee).\n    \n- **Lesser Gods:** Every fig holds seeds that renew slowly, so the Gods have few children. Orphee carried one alone to bear Onur, while Valravn and Giraud, and later Onur and Viscera, each gave a seed. A seed-born God has no fig, and takes the shape of what they embody.\n    \n- **Demi-Gods:** Belaine is the child of Nepenthe and a mortal. He had divine blood but no seed and no fig, took his father's shape, and the Tree never recognised him."}
+	],
+	"edges":[
+		{"id":"898afbcf10f50b38","fromNode":"3f80f5e9f7e51f0d","fromSide":"bottom","toNode":"a2b0a25202902ac6","toSide":"top"},
+		{"id":"c1f8ad4948db00ea","fromNode":"3f80f5e9f7e51f0d","fromSide":"bottom","toNode":"9a576c7024633b00","toSide":"top"},
+		{"id":"e574e26987d5da09","fromNode":"a2b0a25202902ac6","fromSide":"bottom","toNode":"d9823845d5dadd49","toSide":"top"},
+		{"id":"7c330e63102c3737","fromNode":"a2b0a25202902ac6","fromSide":"bottom","toNode":"ce3b2a6cd6233e7f","toSide":"top"},
+		{"id":"9fad548c06598c1a","fromNode":"9a576c7024633b00","fromSide":"bottom","toNode":"b23e8155716be5b1","toSide":"top"},
+		{"id":"6d76b19636b42ecf","fromNode":"9a576c7024633b00","fromSide":"bottom","toNode":"bd8f20d6ef543d95","toSide":"top"},
+		{"id":"65de7ce78afca2ec","fromNode":"d9823845d5dadd49","fromSide":"bottom","toNode":"5f9c36aa6a96d22e","toSide":"top"},
+		{"id":"8011d4d360a9d254","fromNode":"ce3b2a6cd6233e7f","fromSide":"bottom","toNode":"ef1f129754c7ce8a","toSide":"top"},
+		{"id":"d9d53226b549e983","fromNode":"b23e8155716be5b1","fromSide":"bottom","toNode":"ef1f129754c7ce8a","toSide":"top"},
+		{"id":"b9df2e04af8b0a4a","fromNode":"5f9c36aa6a96d22e","fromSide":"bottom","toNode":"6ec657d2c95e0243","toSide":"top"},
+		{"id":"2892b7d1aa4f8237","fromNode":"ef1f129754c7ce8a","fromSide":"bottom","toNode":"6ec657d2c95e0243","toSide":"top"},
+		{"id":"c5c1ca843521cd95","fromNode":"bd8f20d6ef543d95","fromSide":"bottom","toNode":"be7e3da620489fcd","toSide":"top"},
+		{"id":"01ef9620f2c4d0a5","fromNode":"6c5667aaabff44f2","fromSide":"bottom","toNode":"be7e3da620489fcd","toSide":"top"}
+	]
+}

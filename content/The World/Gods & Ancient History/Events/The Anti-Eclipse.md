@@ -1,0 +1,1 @@
+The period of time between the [The Holy War](The%20Holy%20War.md) and before [The Split](The%20Split.md) where [Adonis](Adonis.md) and [Aniva](Aniva.md) stop orbiting the planet due to their conflict; leaving one side in eternal day and the other in eternal night.
